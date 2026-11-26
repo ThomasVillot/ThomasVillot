@@ -13,6 +13,7 @@ Agents LLM · Apprentissage par renforcement · Modèles en local
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Thomas_Villot-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-villot-6a93522b4)
 [![Email](https://img.shields.io/badge/Email-thomasvillot2@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thomasvillot2@gmail.com)
+[![CV](https://img.shields.io/badge/CV-Télécharger_(PDF)-E6B447?style=for-the-badge&logo=readdotcv&logoColor=0E1530&labelColor=E6B447)](https://github.com/ThomasVillot/ThomasVillot/blob/main/cv-thomas-villot.pdf)
 
 </div>
 
