@@ -11,7 +11,7 @@ Je construis des logiciels autour de l'IA : des agents LLM qui tournent en local
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ThomasVillot/SensAI"><img src="assets/sensai-benchmark.png" alt="SensAI : comparaison de modèles Ollama"></a>
+<a href="https://github.com/ThomasVillot/SensAI"><img src="assets/sensai.png" alt="SensAI : interface web, conversation avec appels d’outils"></a>
 <br><br>
 <b><a href="https://github.com/ThomasVillot/SensAI">SensAI</a></b> · assistant de voyage IA en local<br>
 Un agent LLM qui tourne avec Ollama, appelle 14 outils via MCP, garde en mémoire les décisions du voyage et filtre ses entrées et sorties avec des garde-fous. Projet en groupe de 4 : j'ai construit le socle du chatbot (streaming, historique, latence), la boucle d'agent, la journalisation et les métriques, et le banc de test qui a servi à choisir le modèle.
