@@ -1,102 +1,53 @@
-<div align="center">
+<img src="assets/header.svg" alt="Thomas Villot, développeur IA" width="100%">
 
-# Thomas Villot
+Je construis des logiciels autour de l'IA : des agents LLM qui tournent en local, appellent des outils et sont mesurés comme n'importe quel autre code, et des agents qui apprennent par renforcement. En dessous, trois ans de C, C++ et Python à Epitech.
 
-**Étudiant en 3ᵉ année à Epitech Lille · Intelligence artificielle**
+- **Aujourd'hui :** étudiant en 3ᵉ année à Epitech Lille
+- **Je recherche :** un stage en IA, du 29 mars au 31 juillet 2027
+- **Me contacter :** [LinkedIn](https://www.linkedin.com/in/thomas-villot-6a93522b4) · [thomasvillot2@gmail.com](mailto:thomasvillot2@gmail.com) · [CV (PDF)](https://github.com/ThomasVillot/ThomasVillot/blob/main/cv-thomas-villot.pdf)
 
-Agents LLM · Apprentissage par renforcement · Modèles en local
-
-<br>
-
-![Stage IA](https://img.shields.io/badge/Recherche_de_stage_IA-29_mars_→_31_juillet_2027-E6B447?style=for-the-badge&labelColor=0E1530)
-![Lille](https://img.shields.io/badge/Lille-France-E6B447?style=for-the-badge&labelColor=0E1530)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Thomas_Villot-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-villot-6a93522b4)
-[![Email](https://img.shields.io/badge/Email-thomasvillot2@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thomasvillot2@gmail.com)
-[![CV](https://img.shields.io/badge/CV-Télécharger_(PDF)-E6B447?style=for-the-badge&logo=readdotcv&logoColor=0E1530&labelColor=E6B447)](https://github.com/ThomasVillot/ThomasVillot/blob/main/cv-thomas-villot.pdf)
-
-</div>
-
----
-
-### À propos
-
-Je conçois des systèmes d'IA et je mesure ce qu'ils valent vraiment : agents qui apprennent par renforcement, assistants LLM qui tournent en local, outils connectés par MCP. Formé par projets à Epitech, je travaille en équipe sur des bases de code réelles, du prototype jusqu'à la livraison.
-
----
-
-### Projets phares
+## Projets
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-#### 🚀 [Star Trek](https://github.com/ThomasVillot/StarTrek)
-Agent **DQN** qui apprend seul à poser un module lunaire (`LunarLander-v3`).
-Score moyen de **243,6** sur 100 épisodes, au-dessus du seuil de 200, stable sur 5 seeds, avec études d'ablation.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Gymnasium](https://img.shields.io/badge/Gymnasium-0E1530?style=flat-square)
-
+<a href="https://github.com/ThomasVillot/SensAI"><img src="assets/sensai-benchmark.png" alt="SensAI : comparaison de modèles Ollama"></a>
+<br><br>
+<b><a href="https://github.com/ThomasVillot/SensAI">SensAI</a></b> · assistant de voyage IA en local<br>
+Un agent LLM qui tourne avec Ollama, appelle 14 outils via MCP, garde en mémoire les décisions du voyage et filtre ses entrées et sorties avec des garde-fous. Projet en groupe de 4 : j'ai construit le socle du chatbot (streaming, historique, latence), la boucle d'agent, la journalisation et les métriques, et le banc de test qui a servi à choisir le modèle.
 </td>
 <td width="50%" valign="top">
-
-#### 🧭 [SensAI](https://github.com/ThomasVillot/SensAI)
-Assistant de voyage **100 % local** avec Ollama : boucle d'agent avec outils, serveur **MCP**, garde-fous de sécurité, cache sémantique, mémoire SQLite et interface web.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
+<a href="https://github.com/ThomasVillot/StarTrek"><img src="assets/startrek.gif" alt="Star Trek : l'agent DQN pose le module lunaire"></a>
+<br><br>
+<b><a href="https://github.com/ThomasVillot/StarTrek">Star Trek</a></b> · apprentissage par renforcement<br>
+Un agent DQN écrit avec PyTorch qui apprend seul à poser un module lunaire (<code>LunarLander-v3</code>) : score moyen de 243,6 sur 100 épisodes, pour un seuil de 200, stable sur 5 seeds. Projet en groupe de 2 : j'ai restructuré le pipeline d'entraînement et d'évaluation, mené les études d'ablation et rédigé la documentation.
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-
-#### 🪐 [Zappy](https://github.com/ThomasVillot/Zappy)
-Jeu en réseau où des équipes d'**IA autonomes** s'affrontent : serveur, interface graphique temps réel et joueurs qui coopèrent par messages TCP.
-
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SFML](https://img.shields.io/badge/SFML-8CC445?style=flat-square&logo=sfml&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
+<td width="50%" valign="top">
+<a href="https://github.com/ThomasVillot/Zappy"><img src="assets/zappy.png" alt="Zappy : interface graphique d'une partie en cours"></a>
+<br><br>
+<b><a href="https://github.com/ThomasVillot/Zappy">Zappy</a></b> · jeu en réseau entre IA<br>
+Des équipes d'IA autonomes s'affrontent sur une planète torique : serveur C++, joueurs en Python et visualisation temps réel, le tout en TCP. Projet en groupe de 6 : j'ai conçu l'interface graphique en C++ et SFML, organisée en couches (réseau, analyse des messages, monde, rendu).
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ThomasVillot/Dashboard"><img src="assets/dashboard.png" alt="Dashboard : tableau de bord de widgets"></a>
+<br><br>
+<b><a href="https://github.com/ThomasVillot/Dashboard">Dashboard</a></b> · tableau de bord de widgets<br>
+Une application web où l'on s'abonne à des services (météo, Steam, GitHub) pour composer un tableau de bord de widgets qui se rafraîchissent seuls. Projet en groupe de 2 : j'ai développé le backend NestJS (connexion JWT et OAuth Google/GitHub, abonnements OAuth 2.0, services météo, Steam et GitHub, rôle admin) et mis en place Docker Compose.
 </td>
 </tr>
 </table>
 
----
+## Stack
 
-### Stack
+**IA et données** · Python, PyTorch, Gymnasium, Ollama, MCP<br>
+**Langages** · C, C++, Python, TypeScript<br>
+**Web** · React, NestJS, Node.js, PostgreSQL, Prisma<br>
+**Outils** · Git, Docker, GitHub Actions, Linux
 
-**IA et données**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-0E1530?style=flat-square)
-![Gymnasium](https://img.shields.io/badge/Gymnasium-0E1530?style=flat-square)
+## Ma façon de travailler
 
-**Langages**
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Web et mobile**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-**Outils**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-### Ma façon de travailler
-
-- **Rigueur.** Je valide chaque résultat avant de le présenter : expériences reproductibles sur plusieurs seeds, tests automatisés, intégration continue.
-- **Transmission.** J'écris un code lisible et documenté, et j'aime expliquer : j'ai animé une initiation à la programmation pour des lycéens.
-- **Engagement.** Habitué au rythme projet d'Epitech, je livre en équipe et dans les délais.
+**Rigueur.** Je valide chaque résultat avant de le présenter : expériences reproductibles sur plusieurs seeds, tests automatisés, intégration continue.<br>
+**Transmission.** J'écris un code lisible et documenté, et j'aime expliquer : j'ai animé une initiation à la programmation pour des lycéens.<br>
+**Engagement.** Habitué au rythme projet d'Epitech, je livre en équipe et dans les délais.
